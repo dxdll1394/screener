@@ -1,0 +1,6 @@
+data_cache.db
+.DS_Store
+.claude/
+*.pyc
+__pycache__/
+
